@@ -1,0 +1,81 @@
+[13-Oct-2025 22:22:00 America/New_York] Migrating to 3.1.1 (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.0.2_to_3.1.1.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to 3.1.1
+[13-Oct-2025 22:22:01 America/New_York] Migrating sales tax history. The number of sales that will be migrated is 0
+[13-Oct-2025 22:22:01 America/New_York] Migrating sales tax history. The number of sales that will be migrated is finished.
+[13-Oct-2025 22:22:01 America/New_York] Migrating to 3.2.0 (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.1.1_to_3.2.0.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to 3.2.0
+[13-Oct-2025 22:22:01 America/New_York] Migrating to 3.2.1 (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.2.0_to_3.2.1.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to 3.2.1
+[13-Oct-2025 22:22:01 America/New_York] Migrating to attributes (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_attributes.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to attributes
+[13-Oct-2025 22:22:01 America/New_York] Migrating to 3.3.0 (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.2.1_to_3.3.0.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to 3.3.0
+[13-Oct-2025 22:22:01 America/New_York] Migrating to indiagst (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_indiagst.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to indiagst
+[13-Oct-2025 22:22:01 America/New_York] Migrating tax configuration
+[13-Oct-2025 22:22:01 America/New_York] Migrating tax configuration completed
+[13-Oct-2025 22:22:01 America/New_York] Migrating to indiagst1 (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_indiagst1.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to indiagst1
+[13-Oct-2025 22:22:01 America/New_York] Fix definition of Supplier.Tax Id
+[13-Oct-2025 22:22:01 America/New_York] Definition of Supplier.Tax Id corrected
+[13-Oct-2025 22:22:01 America/New_York] Migrating to indiagst2 (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_indiagst2.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to indiagst2
+[13-Oct-2025 22:22:01 America/New_York] Migrating to type (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_decimal_attribute_type.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to type
+[13-Oct-2025 22:22:01 America/New_York] Migrating to 4217 (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_add_iso_4217.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to 4217
+[13-Oct-2025 22:22:01 America/New_York] Migrating to paymenttracking (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_paymenttracking.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to paymenttracking
+[13-Oct-2025 22:22:01 America/New_York] Migrating to refundtracking (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_refundtracking.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to refundtracking
+[13-Oct-2025 22:22:01 America/New_York] Migrating to dbfix (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_dbfix.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to dbfix
+[13-Oct-2025 22:22:01 America/New_York] Migrating to datetime (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.0_fix_attribute_datetime.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to datetime
+[13-Oct-2025 22:22:01 America/New_York] Migrating to paymentdatefix (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.2_paymentdatefix.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to paymentdatefix
+[13-Oct-2025 22:22:01 America/New_York] Migrating to saleschangeprice (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.2_saleschangeprice.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to saleschangeprice
+[13-Oct-2025 22:22:01 America/New_York] Migrating modify_attr_links_constraint
+[13-Oct-2025 22:22:01 America/New_York] Migrating to constraint (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.2_modify_attr_links_constraint.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to constraint
+[13-Oct-2025 22:22:01 America/New_York] Migrating modify_attr_links_constraint
+[13-Oct-2025 22:22:01 America/New_York] Migrating add_item_kit_number
+[13-Oct-2025 22:22:01 America/New_York] Migrating to number (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.3_add_kits_item_number.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to number
+[13-Oct-2025 22:22:01 America/New_York] Migrating add_item_kit_number
+[13-Oct-2025 22:22:01 America/New_York] Migrating modify_session_datatype
+[13-Oct-2025 22:22:01 America/New_York] Migrating to datatype (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.3.4_modify_session_datatype.sql)
+[13-Oct-2025 22:22:01 America/New_York] Migrated to datatype
+[13-Oct-2025 22:22:01 America/New_York] Migrating modify_session_datatype
+[13-Oct-2025 22:22:01 America/New_York] Migrating database_optimizations
+[13-Oct-2025 22:22:01 America/New_York] Migrating to optimizations (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.4.0_database_optimizations.sql)
+[13-Oct-2025 22:22:02 America/New_York] Migrated to optimizations
+[13-Oct-2025 22:22:02 America/New_York] Migrating database_optimizations completed
+[13-Oct-2025 22:22:02 America/New_York] Migrating remove_duplicate_links
+[13-Oct-2025 22:22:02 America/New_York] Migrating remove_duplicate_links completed
+[13-Oct-2025 22:22:02 America/New_York] Migrating expense categories module
+[13-Oct-2025 22:22:02 America/New_York] Migrating expense categories module completed
+[13-Oct-2025 22:22:02 America/New_York] Migrating database to CodeIgniter4 formats
+[13-Oct-2025 22:22:02 America/New_York] Migrating to conversion (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.4.0_ci4_conversion.sql)
+[13-Oct-2025 22:22:02 America/New_York] Migrated to conversion
+[13-Oct-2025 22:22:02 America/New_York] Migrating to CodeIgniter4 formats completed
+[13-Oct-2025 22:22:02 America/New_York] Migrating to constraint (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.4.0_attribute_links_unique_constraint.sql)
+[13-Oct-2025 22:22:03 America/New_York] Migrated to constraint
+[13-Oct-2025 22:22:03 America/New_York] Migrating sessions table
+[13-Oct-2025 22:22:03 America/New_York] Migrating to table (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.4.1_migrate_sessions_table.sql)
+[13-Oct-2025 22:22:03 America/New_York] Migrated to table
+[13-Oct-2025 22:22:03 America/New_York] Migrating sessions table
+[13-Oct-2025 22:22:03 America/New_York] Migrating Optimization Indices
+[13-Oct-2025 22:22:03 America/New_York] Migrating Optimization Indices
+[13-Oct-2025 22:22:03 America/New_York] Migrating attribute_links unique constraint started
+[13-Oct-2025 22:22:03 America/New_York] Migrating to constraint (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.4.1_attribute_links_unique_constraint.sql)
+[13-Oct-2025 22:22:03 America/New_York] Migrated to constraint
+[13-Oct-2025 22:22:03 America/New_York] Migrating config table
+[13-Oct-2025 22:22:03 America/New_York] Migrating to keys (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.4.2_missing_config_keys.sql)
+[13-Oct-2025 22:22:03 America/New_York] Migrated to keys
+[13-Oct-2025 22:22:03 America/New_York] Migrating config table
+[13-Oct-2025 22:22:03 America/New_York] Migrating config table
+[13-Oct-2025 22:22:03 America/New_York] Migrating to keys (file: /home3/kidspal1/stopnshop.kidspalace.co.ke/app/Database/Migrations/sqlscripts/3.4.2_missing_config_keys.sql)
+[13-Oct-2025 22:22:03 America/New_York] Migrated to keys
+[13-Oct-2025 22:22:03 America/New_York] Migrating config table
